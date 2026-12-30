@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and retain the bulletin attribution in NOTICE.md."
+title: "Taiwan Strait activity, 2020–2026"
+type: dataset
+authors:
+  - family-names: Liu
+    given-names: Jingye
+version: "2026.11.05"
+keywords:
+  - Taiwan Strait
+  - political economy
+  - daily reports
+  - data quality
